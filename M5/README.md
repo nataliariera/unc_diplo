@@ -67,7 +67,7 @@ Las herramientas disponibles varían en calidad, costo, privacidad de los datos 
 
 - Precisión.
 - Coincidencia entre las 3 repeticiones.
-- Tiempo por 500 palabras frente a la línea base.
+- Tiempo por 100 palabras frente a la línea base.
 
 **Cualitativa**
 
@@ -80,7 +80,6 @@ Las herramientas disponibles varían en calidad, costo, privacidad de los datos 
 
 ## Estructura del repositorio
 
-> Ajustar según los archivos que finalmente se suban.
 
 ```
 .
@@ -90,11 +89,5 @@ Las herramientas disponibles varían en calidad, costo, privacidad de los datos 
 ├── resultados/     # respuestas del modelo por fragmento y repetición
 └── analisis/       # hoja de cálculo de comparación y clasificación de errores
 ```
-
-## Registro de pruebas
-
-| Fecha | Versión del modelo mostrada | Prompt | Fragmento | Repetición | Parámetros |
-|-------|-----------------------------|--------|-----------|------------|------------|
-|       |                             |        |           |            |            |
 
 
